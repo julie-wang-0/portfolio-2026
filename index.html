@@ -1108,6 +1108,15 @@ body{font-family:'IBM Plex Sans',sans-serif;background:var(--bg);color:var(--tex
   }
 }
 
+.treat-screens{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem 1rem;margin-top:1.5rem}
+.treat-screen{min-width:0;margin:0}
+.treat-screen button{display:block;width:100%;padding:0;border:1px solid var(--border);border-radius:8px;overflow:hidden;background:var(--bg);cursor:zoom-in}
+.treat-screen button:focus-visible{outline:2px solid var(--green);outline-offset:4px}
+.treat-screen img{display:block;width:100%;height:auto}
+.treat-screen figcaption{font-size:0.8125rem;line-height:1.5;color:var(--text-secondary);margin-top:0.75rem}
+.treat-screen figcaption strong{display:block;font-weight:500;color:var(--text-primary);margin-bottom:0.25rem}
+@media(max-width:600px){.treat-screens{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem 0.75rem}}
+@media(max-width:380px){.treat-screens{grid-template-columns:minmax(0,1fr);max-width:260px;margin-left:auto;margin-right:auto}}
 </style>
 </head>
 <body>
@@ -1871,7 +1880,30 @@ body{font-family:'IBM Plex Sans',sans-serif;background:var(--bg);color:var(--tex
     </div></div>
     <div class="cs-body-area"><div class="page-inner">
       <div class="section-label">Work in progress</div>
-      <div class="body-text">I'm still designing and building Treat Tracker. I'll share more of the process and screens here as the project develops.</div>
+      <div class="body-text">I designed Treat Tracker in Figma, then used AI to help build it, directing and refining the implementation along the way.</div>
+      <div class="body-text">I'm currently testing it on my own phone as a progressive web app (PWA): a website you can add to your home screen and use like an app. It isn't publicly launched yet. I'm using it to log my own drinks and work through the rough edges, such as making photo background removal faster.</div>
+      <div class="treat-screens">
+        <figure class="treat-screen">
+          <button type="button" data-caption="Treat Tracker: Home" onclick="openSketchLightbox(this)" aria-label="Enlarge Treat Tracker home screen"><img src="assets/treat-tracker-home.webp" width="864" height="1928" alt="Treat Tracker home screen with a weekly spending summary and a visual collection of drinks" loading="lazy"></button>
+          <figcaption><strong>Home</strong>A little collection of recent treats, with spending at a glance.</figcaption>
+        </figure>
+        <figure class="treat-screen">
+          <button type="button" data-caption="Treat Tracker: Add a treat" onclick="openSketchLightbox(this)" aria-label="Enlarge add treat screen"><img src="assets/treat-tracker-add-treat.webp" width="864" height="1928" alt="Add treat form with date selection, photo options, and drink details" loading="lazy"></button>
+          <figcaption><strong>Add a treat</strong>Log a drink with a date, photo, and a few details.</figcaption>
+        </figure>
+        <figure class="treat-screen">
+          <button type="button" data-caption="Treat Tracker: Templates" onclick="openSketchLightbox(this)" aria-label="Enlarge templates screen"><img src="assets/treat-tracker-templates.webp" width="864" height="1928" alt="Saved drink templates with names, shops, and prices" loading="lazy"></button>
+          <figcaption><strong>Templates</strong>Keep favorite orders handy for next time.</figcaption>
+        </figure>
+        <figure class="treat-screen">
+          <button type="button" data-caption="Treat Tracker: History" onclick="openSketchLightbox(this)" aria-label="Enlarge history screen"><img src="assets/treat-tracker-history.webp" width="864" height="1928" alt="Searchable drink history grouped by month with dates and prices" loading="lazy"></button>
+          <figcaption><strong>History</strong>Look back through past drinks, dates, and prices.</figcaption>
+        </figure>
+        <figure class="treat-screen">
+          <button type="button" data-caption="Treat Tracker: Settings" onclick="openSketchLightbox(this)" aria-label="Enlarge settings screen"><img src="assets/treat-tracker-settings.webp" width="864" height="1928" alt="Settings for default price, home timeframe, appearance, and data backup" loading="lazy"></button>
+          <figcaption><strong>Settings</strong>Adjust preferences and manage personal data.</figcaption>
+        </figure>
+      </div>
     </div></div>
   </div>
 
