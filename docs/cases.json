@@ -1,0 +1,786 @@
+{
+  "0": {
+    "name": "Caltrain / SamTrans",
+    "category": "Marketing & Communications",
+    "date": "June 2025–January 2026",
+    "role": "Customer Experience Analyst",
+    "hero": "caltrain-parkmobile.png",
+    "heroHtml": "<img src=\"assets/caltrain-clipper.png\" width=\"500\" height=\"500\" alt=\"A blue Clipper card with a white sailboat logo.\"><img src=\"assets/caltrain-parkmobile.png\" width=\"500\" height=\"500\" alt=\"A phone showing a parking spot in ParkMobile next to a pink car.\"><img src=\"assets/caltrain-ticket-machine.png\" width=\"500\" height=\"500\" alt=\"A red and white Caltrain ticket machine.\">",
+    "summary": "Survey recruitment, service announcements, and research summaries for Caltrain and SamTrans riders.",
+    "metadata": [
+      {
+        "label": "Role",
+        "value": "Customer Experience Analyst"
+      },
+      {
+        "label": "Timeline",
+        "value": "June 2025–January 2026"
+      },
+      {
+        "label": "Tools",
+        "value": "Qualtrics, Figma, HTML/CSS"
+      }
+    ],
+    "overview": "<div class=\"top-pill-row\"><span class=\"card-pill\">Market Research</span><span class=\"card-pill\">Content Strategy</span><span class=\"card-pill\">UX Design</span><span class=\"card-pill\">Campaign Design</span><span class=\"card-pill\">Project Coordination</span></div>",
+    "sections": [
+      {
+        "title": "Launching the R.I.D.E. survey initiative",
+        "id": "section-0",
+        "intro": "",
+        "textLayout": "two-column",
+        "mediaLayout": "full",
+        "contextHtml": "<p>I worked with our market research manager to launch R.I.D.E. (Riders who Influence Decisions &amp; Experiences). I wrote the recruitment and follow-up surveys in Qualtrics and designed and coded a reusable email template in HTML and CSS.</p><p>“Our trains run on your feedback.” The Caltrain email gives riders two things up front — a reason to weigh in and a promise that it’ll only take two minutes. At the end of the survey, riders could opt in to hear from us again.</p><p>I adapted the invitation for social posts and worked with our social media team to reach riders outside our email list. I also designed flyers with QR codes for tabling events. The survey initiative collected over 1,000 responses, which I summarized for the team.</p>",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<div class=\"media-stage media-stage-pair media-stage-posters ride-materials\"><figure class=\"media-stage-item\"><img src=\"assets/ride-email-template-caltrain.webp\" alt=\"Caltrain survey email inviting riders to share feedback in two minutes\"><figcaption>Caltrain · two-minute survey invitation</figcaption></figure><figure class=\"media-stage-item\"><img src=\"assets/ride-outreach-samtrans-flyer.webp\" alt=\"SamTrans R.I.D.E. recruitment graphic\"><figcaption>SamTrans · scan to take the survey</figcaption></figure><figure class=\"media-stage-item\"><img src=\"assets/ride-survey-flyers.webp\" width=\"1152\" height=\"1534\" loading=\"lazy\" alt=\"Illustrated Caltrain and SamTrans flyers spread out on a table, each with a QR code for the survey.\"><figcaption>Printed survey flyers</figcaption></figure></div>"
+          }
+        ]
+      },
+      {
+        "id": "app-retirement",
+        "intro": "",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<div class=\"media-stage retirement-materials\"><figure class=\"media-stage-item\"><img src=\"assets/caltrain-retirement-banner.webp\" width=\"2068\" height=\"684\" loading=\"lazy\" decoding=\"async\" alt=\"Caltrain website banner mockup. The Caltrain Mobile app is retiring in October. Read the announcement to find out about new alternatives.\"><figcaption>App retirement banner mockup</figcaption></figure><figure class=\"media-stage-item buy-preview\"><img src=\"assets/caltrain-how-to-buy.webp\" width=\"1903\" height=\"4688\" loading=\"lazy\" decoding=\"async\" alt=\"Caltrain’s How to Buy mockup groups electronic payments, in-person purchases at ticket machines and headquarters, and daily and monthly parking.\"><figcaption>“How to Buy” · select image for full mockup</figcaption></figure></div>"
+          }
+        ],
+        "title": "Communicating the Caltrain app retirement",
+        "contextHtml": "<p>When the vendor contract came up for renewal, Caltrain decided to retire its app. Riders used it for tickets and parking, but the new parking app, ParkMobile, wouldn’t be ready right away.</p><p>I wrote the notices on trains and digital signs at stations to remind riders they could still pay for both at a ticket machine. On the website, I walked through each option. I also coordinated the rollout and worked with translators on the Chinese and Spanish versions.</p>"
+      },
+      {
+        "title": "Translating survey data to digestible infographics",
+        "id": "section-1",
+        "intro": "",
+        "textLayout": "two-column",
+        "mediaLayout": "full",
+        "contextHtml": "<p>In Caltrain’s annual customer satisfaction survey, 93% of respondents said they were satisfied. That was the highest share in 27 years.</p><p>I led the Caltrain infographic with that comparison, then paired the numbers with riders’ own comments about cleaner trains and shorter commutes. I designed summaries for both agencies and adapted them for the web and social media.</p>",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<div class=\"media-stage media-stage-pair media-stage-posters\"><figure class=\"media-stage-item\"><img src=\"assets/caltrain-2025-customer-satisfaction-survey-results.webp\" alt=\"Caltrain 2025 Customer Satisfaction Survey infographic\"><figcaption>Caltrain · customer satisfaction findings</figcaption></figure><figure class=\"media-stage-item\"><img src=\"assets/samtrans-2025-customer-satisfaction-survey-results.webp\" alt=\"SamTrans 2025 Customer Satisfaction Survey infographic\"><figcaption>SamTrans · customer satisfaction findings</figcaption></figure></div>"
+          }
+        ]
+      },
+      {
+        "title": "Real-time bus information page design",
+        "id": "section-2",
+        "intro": "",
+        "textLayout": "two-column",
+        "mediaLayout": "full",
+        "contextHtml": "<p>I designed a page for SamTrans riders to open by scanning a QR code at their stop. The first thing they’d want to know was whether their bus was running late.</p><p>On the original page, it was easy to miss the arrival times tucked under each route. I put service alerts and the next three arrivals up top so riders could see how long they’d be waiting. They could scroll down for later departures, maps, and fares.</p>",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<div class=\"media-stage stop-comparison\"><div class=\"stop-views\" role=\"radiogroup\" aria-label=\"Bus stop page comparison\"><label><input type=\"radio\" name=\"stop-view\" value=\"mobile\" checked><span>Mobile</span></label><label><input type=\"radio\" name=\"stop-view\" value=\"desktop\"><span>Desktop</span></label></div><div class=\"stop-pair stop-mobile\"><figure class=\"media-stage-item\"><figcaption>Before</figcaption><div class=\"stop-preview\" tabindex=\"0\" role=\"region\" aria-label=\"Mobile · Before\"><img src=\"assets/samtrans-bus-stop-before-mobile.webp\" width=\"625\" height=\"3521\" loading=\"lazy\" decoding=\"async\" alt=\"Original SamTrans mobile page for Menlo College, with arrival times above the full timetable.\"></div></figure><figure class=\"media-stage-item\"><figcaption>After (concept)</figcaption><div class=\"stop-preview\" tabindex=\"0\" role=\"region\" aria-label=\"Mobile · After (concept)\"><img src=\"assets/samtrans-bus-stop-page.webp\" width=\"350\" height=\"1354\" loading=\"lazy\" decoding=\"async\" alt=\"Mobile concept for Kaiser Medical Center, with service alerts and three upcoming buses shown in minutes.\"></div></figure></div><div class=\"stop-pair stop-desktop\"><figure class=\"media-stage-item\"><figcaption>Before</figcaption><div class=\"stop-preview\" tabindex=\"0\" role=\"region\" aria-label=\"Desktop · Before\"><img src=\"assets/samtrans-bus-stop-before-desktop.webp\" width=\"1920\" height=\"3499\" loading=\"lazy\" decoding=\"async\" alt=\"Original SamTrans desktop page for Kaiser Medical Center, with separate schedules for each route.\"></div></figure><figure class=\"media-stage-item\"><figcaption>After (concept)</figcaption><div class=\"stop-preview\" tabindex=\"0\" role=\"region\" aria-label=\"Desktop · After (concept)\"><img src=\"assets/samtrans-bus-stop-desktop.webp\" width=\"1356\" height=\"2859\" loading=\"lazy\" decoding=\"async\" alt=\"Desktop concept for Kaiser Medical Center, with upcoming arrivals above the route filters and map.\"></div></figure></div><span class=\"preview-hint\">Scroll within each preview · select an image to enlarge</span></div>"
+          }
+        ]
+      }
+    ],
+    "subtitle": "Rider outreach and public information",
+    "lead": "How do you ask a commuter for two minutes of their time?",
+    "detail": "I helped Caltrain and SamTrans recruit a rider panel and turn survey findings into stories riders could read at a glance. When Caltrain retired its mobile app, I wrote the notices explaining what riders could use instead."
+  },
+  "1": {
+    "name": "Branch",
+    "category": "UI/UX",
+    "date": "May–August 2024",
+    "role": "UI/UX Intern",
+    "hero": "branch-alerts.webp",
+    "summary": "I helped establish consistent UI patterns across Branch through a platform audit, reusable components, and implementation guidance.",
+    "metadata": [
+      {
+        "label": "Role",
+        "value": "UI/UX Intern"
+      },
+      {
+        "label": "Timeline",
+        "value": "3 months"
+      },
+      {
+        "label": "Team",
+        "value": "Me, Design Director, PMs, Engineers"
+      },
+      {
+        "label": "Tools",
+        "value": "Figma · Notion · Google Suite"
+      }
+    ],
+    "overview": "<div class=\"top-pill-row\"><span class=\"card-pill\">Design Systems</span><span class=\"card-pill\">UI Audit</span><span class=\"card-pill\">Documentation</span><span class=\"card-pill\">Component Standardization</span><span class=\"card-pill\">Cross-functional Collaboration</span></div>",
+    "sections": [
+      {
+        "title": "The context",
+        "id": "section-0",
+        "intro": "",
+        "textLayout": "two-column",
+        "mediaLayout": "full",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<div class=\"point-stage point-stage-problems\"><ul class=\"point-grid\"><li class=\"point-card\"><span class=\"point-kicker\"><span class=\"point-symbol\" aria-hidden=\"true\">01</span>Problem 01</span><h3>Familiar actions looked different</h3><p>Buttons, fields, and alerts varied across the product. Users had to interpret patterns that should have felt familiar.</p><span class=\"point-direction\">↳ Define consistent components</span></li><li class=\"point-card\"><span class=\"point-kicker\"><span class=\"point-symbol\" aria-hidden=\"true\">02</span>Problem 02</span><h3>Teams lacked a shared reference</h3><p>Without clear usage rules, product and engineering teams repeatedly had to decide which variation to use.</p><span class=\"point-direction\">↳ Document patterns and behavior</span></li></ul></div>"
+          }
+        ],
+        "contextHtml": "<p>As a UI/UX intern, I worked with the Design Director, PMs, and engineers to replace inconsistent interface patterns with shared standards.</p>"
+      },
+      {
+        "id": "approach",
+        "title": "From audit to shared standards",
+        "intro": "",
+        "contextHtml": "<p>First, I needed to understand where patterns broke down. Then I turned those findings into documentation and component rules the team could use during implementation.</p>",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<ul class=\"work-area-grid\"><li class=\"work-area\"><div class=\"work-area-visual\"><img src=\"assets/branch-audit.webp\" alt=\"Audit\"></div><h3>Audit</h3><p>Find recurring issues across core workflows and less visible states.</p></li><li class=\"work-area\"><div class=\"work-area-visual\"><img src=\"assets/branch-documentation.webp\" alt=\"Document\"></div><h3>Document</h3><p>Turn findings into a reference the team could prioritize and implement.</p></li><li class=\"work-area\"><div class=\"work-area-visual\"><img src=\"assets/branch-design-system-updates.webp\" alt=\"Standardize\"></div><h3>Standardize</h3><p>Define reusable components and rules with engineering.</p></li></ul>"
+          }
+        ]
+      },
+      {
+        "title": "Finding the patterns",
+        "id": "section-1",
+        "intro": "",
+        "textLayout": "two-column",
+        "mediaLayout": "full",
+        "blocks": [
+          {
+            "kind": "media",
+            "layout": "full",
+            "html": "<div class=\"media-stage media-stage-single\"><div class=\"media-stage-item\"><img class=\"case-image\" src=\"assets/branch-audit.webp\" alt=\"Branch UI/UX audit summary showing evaluated product areas and key UI categories identified\"></div></div>"
+          }
+        ],
+        "contextHtml": "<div><p>I recorded screenshots, questions, and recommendations in Notion, then audited three core product areas. This helped separate isolated issues from patterns repeated across the platform.</p></div><div><p>I reviewed component variations and less visible states with access to different account types. Buttons alone had more than twelve variations; fields and typography also lacked consistent rules.</p></div>"
+      },
+      {
+        "title": "Making the audit actionable",
+        "id": "section-2",
+        "intro": "",
+        "textLayout": "two-column",
+        "mediaLayout": "full",
+        "blocks": [
+          {
+            "kind": "media",
+            "layout": "full",
+            "html": "<div class=\"media-stage media-stage-single\"><div class=\"media-stage-item\"><img class=\"case-image\" src=\"assets/branch-documentation.webp\" alt=\"Branch documentation summary showing 200 plus UI inconsistency instances and visual documentation examples\"></div></div>"
+          }
+        ],
+        "contextHtml": "<div><p>I organized findings across tooltips, error messages, date pickers, navigation, form fields, buttons, and empty states. Figma documentation made the differences visible and gave PMs and engineers a shared plan.</p></div><div><p>Each issue explained where it appeared, how to reproduce it, and what should change. The goal was to let the team prioritize and act without needing a separate explanation for every instance.</p></div>"
+      },
+      {
+        "title": "Defining the standard",
+        "id": "section-3",
+        "intro": "",
+        "textLayout": "two-column",
+        "mediaLayout": "full",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<ol class=\"feature-sequence\"><li class=\"feature-row\"><div class=\"feature-art\"><img src=\"assets/branch-design-system-updates.webp\" alt=\"Filter button variants and standardized component\"></div><div class=\"feature-copy\"><p>Reduce the choice of variants. Repeated filter actions should use a consistent component rather than a different treatment on every page.</p></div></li><li class=\"feature-row\"><div class=\"feature-art\"><img src=\"assets/branch-form-validation.webp\" alt=\"Before and after form validation documentation\"></div><div class=\"feature-copy\"><p>Define the message as well as the field. I standardized validation formatting, including capitalization and icon usage, so feedback followed a shared pattern.</p></div></li><li class=\"feature-row\"><div class=\"feature-art\"><img src=\"assets/branch-alerts.webp\" alt=\"Default alerts, toast messages, and large alerts\"></div><div class=\"feature-copy\"><p>Make the rules part of the component. Alert type, placement, and dismissibility needed clear definitions. I reviewed proposals with engineering to fit the existing system.</p></div></li></ol>"
+          }
+        ],
+        "contextHtml": "<p>I reduced unnecessary variation and defined both appearance and behavior. Three examples show how the standards became concrete.</p>"
+      },
+      {
+        "title": "The outcome",
+        "id": "section-4",
+        "intro": "",
+        "textLayout": "two-column",
+        "mediaLayout": "full",
+        "blocks": [],
+        "contextHtml": "<div><p>The work produced standardized components, state definitions, and documentation used by engineers during feature development. It helped align decisions across design, product, and engineering.</p></div><div><p>Implementation was ongoing when my internship ended. The components and documentation gave the team a foundation for continuing the cleanup beyond my internship.</p></div>"
+      },
+      {
+        "title": "Takeaways",
+        "id": "section-5",
+        "intro": "",
+        "textLayout": "two-column",
+        "mediaLayout": "full",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<div class=\"point-stage point-stage-takeaways\"><ul class=\"point-grid\"><li class=\"point-card\"><span class=\"point-kicker\"><span class=\"point-symbol\" aria-hidden=\"true\">01</span>Takeaway 01</span><h3>A standard needs instructions</h3><p>Reusable components become useful when people know when to use them and how their states behave.</p></li><li class=\"point-card\"><span class=\"point-kicker\"><span class=\"point-symbol\" aria-hidden=\"true\">02</span>Takeaway 02</span><h3>Documentation is design work</h3><p>A clear record of the issue, its location, and the proposed fix helps a team act without another meeting.</p></li><li class=\"point-card\"><span class=\"point-kicker\"><span class=\"point-symbol\" aria-hidden=\"true\">03</span>Takeaway 03</span><h3>Bring engineering in early</h3><p>Understanding implementation constraints helped me define standards the team could realistically apply.</p></li></ul></div>"
+          }
+        ],
+        "contextHtml": ""
+      }
+    ],
+    "subtitle": "Standardizing design components for a platform supporting 100,000+ brands",
+    "lead": "I audited Branch’s platform and standardized seven UI areas to make its interface more consistent and easier to maintain.",
+    "detail": "I documented 200+ inconsistencies and defined shared patterns that PMs and engineers could use to prioritize, implement, and review the cleanup."
+  },
+  "2": {
+    "name": "Neoboard",
+    "category": "UI/UX",
+    "date": "October–December 2023",
+    "role": "UI/UX Lead (Intern)",
+    "hero": "neoboard-dashboard.webp",
+    "summary": "I led design interns in clarifying Neoboard’s product structure, organizing the team’s work, and designing its dashboard and tagging flows.",
+    "metadata": [
+      {
+        "label": "Role",
+        "value": "UI/UX Lead (Intern)"
+      },
+      {
+        "label": "Timeline",
+        "value": "1 quarter"
+      },
+      {
+        "label": "Team",
+        "value": "Me + 2 design interns"
+      },
+      {
+        "label": "Tools",
+        "value": "Figma · FigJam"
+      }
+    ],
+    "overview": "<div class=\"top-pill-row\"><span class=\"card-pill\">Design Leadership</span><span class=\"card-pill\">Information Architecture</span><span class=\"card-pill\">Design Systems</span><span class=\"card-pill\">Stakeholder Management</span><span class=\"card-pill\">Branding</span></div>",
+    "sections": [
+      {
+        "title": "The context",
+        "id": "section-0",
+        "intro": "",
+        "textLayout": "two-column",
+        "mediaLayout": "full",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<ul class=\"work-area-grid\"><li class=\"work-area\"><div class=\"work-area-visual\"><span class=\"area-diagram area-diagram-map\" aria-hidden=\"true\"><i></i><i></i><i></i></span></div><h3>Product structure</h3><p>Clarify essential functions and reorganize the sitemap with the CEO.</p></li><li class=\"work-area\"><div class=\"work-area-visual\"><span class=\"area-diagram area-diagram-files\" aria-hidden=\"true\"><i></i><i></i><i></i></span></div><h3>Team foundations</h3><p>Organize Figma work, naming conventions, and handoff practices.</p></li><li class=\"work-area\"><div class=\"work-area-visual\"><img src=\"assets/neoboard-dashboard.webp\" alt=\"Core interfaces\"></div><h3>Core interfaces</h3><p>Design the dashboard and the Tags feature flow.</p></li></ul>"
+          }
+        ],
+        "contextHtml": "<p>As UI/UX lead intern, I led a three-person design team. My work connected product definition, collaboration practices, and interface design.</p>"
+      },
+      {
+        "title": "Clarifying the foundation",
+        "id": "section-1",
+        "intro": "",
+        "textLayout": "two-column",
+        "mediaLayout": "full",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<div class=\"point-stage point-stage-problems\"><ul class=\"point-grid\"><li class=\"point-card\"><span class=\"point-kicker\"><span class=\"point-symbol\" aria-hidden=\"true\">01</span>Problem 01</span><h3>Features preceded priorities</h3><p>The sitemap reached beyond the product’s documented core functions. We needed agreement on what the platform should do first.</p><span class=\"point-direction\">↳ Clarify the product model</span></li><li class=\"point-card\"><span class=\"point-kicker\"><span class=\"point-symbol\" aria-hidden=\"true\">02</span>Problem 02</span><h3>The file obscured the flow</h3><p>Overlapping drafts and unlabelled frames made it hard to identify current work and understand the intended user journey.</p><span class=\"point-direction\">↳ Separate exploration, handoff, and archive</span></li></ul></div>"
+          }
+        ],
+        "contextHtml": "<p>I worked with the CEO to clarify the platform’s purpose, then gave the design team a more usable foundation.</p>"
+      },
+      {
+        "title": "Helping the team move together",
+        "id": "section-2",
+        "intro": "",
+        "textLayout": "two-column",
+        "mediaLayout": "full",
+        "blocks": [],
+        "contextHtml": "<div><p>I introduced file organization, naming conventions, and commenting practices so designers could work independently while keeping the product coherent.</p></div><div><p>Regular cross-functional conversations surfaced priorities, dependencies, and open questions. The design process became part of my responsibility alongside the visual work.</p></div>"
+      },
+      {
+        "title": "Designing the core experience",
+        "id": "section-3",
+        "intro": "",
+        "textLayout": "two-column",
+        "mediaLayout": "full",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<ol class=\"feature-sequence\"><li class=\"feature-row\"><div class=\"feature-art\"><img src=\"assets/neoboard-dashboard.webp\" alt=\"Neoboard dashboard design\"></div><div class=\"feature-copy\"><p>Put useful information first. I designed hierarchy around relevant student activity and upcoming deadlines, with clearer navigation and content grouping.</p></div></li><li class=\"feature-row\"><div class=\"feature-art\"><img src=\"assets/neoboard-tags-flow.webp\" alt=\"Neoboard Tags creation flow\"></div><div class=\"feature-copy\"><p>Make organization a repeatable action. Users could create, apply, edit, and filter tags across views. I designed the core flow and a visual direction the team used in other screens.</p></div></li></ol>"
+          }
+        ],
+        "contextHtml": "<p>Clearer priorities became concrete interfaces: a dashboard that establishes hierarchy and a tagging flow that supports organization.</p>"
+      },
+      {
+        "title": "The outcome",
+        "id": "section-4",
+        "intro": "",
+        "textLayout": "two-column",
+        "mediaLayout": "full",
+        "blocks": [],
+        "contextHtml": "<div><p>The work included dashboard designs, a Tags dashboard and creation flow, and a clearer approach to navigation and information hierarchy.</p></div><div><p>Structured files, naming standards, component practices, and documentation supported future collaboration and handoff. Together, these practices gave the team a clearer foundation for continuing product development.</p></div>"
+      },
+      {
+        "title": "Takeaways",
+        "id": "section-5",
+        "intro": "",
+        "textLayout": "two-column",
+        "mediaLayout": "full",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<div class=\"point-stage point-stage-takeaways\"><ul class=\"point-grid\"><li class=\"point-card\"><span class=\"point-kicker\"><span class=\"point-symbol\" aria-hidden=\"true\">01</span>Takeaway 01</span><h3>Create clarity before more screens</h3><p>A shared product model and clear priorities make subsequent interface decisions more purposeful.</p></li><li class=\"point-card\"><span class=\"point-kicker\"><span class=\"point-symbol\" aria-hidden=\"true\">02</span>Takeaway 02</span><h3>Lead the process, too</h3><p>Naming standards, file organization, and team conversations were part of my design responsibility.</p></li><li class=\"point-card\"><span class=\"point-kicker\"><span class=\"point-symbol\" aria-hidden=\"true\">03</span>Takeaway 03</span><h3>Leave reusable foundations</h3><p>Documentation helped other designers and engineers continue the work with greater independence.</p></li></ul></div>"
+          }
+        ],
+        "contextHtml": ""
+      }
+    ],
+    "subtitle": "From chaos to clarity — leading design at an early-stage startup",
+    "lead": "I brought structure to Neoboard’s design process and designed core workflows for its education platform.",
+    "detail": "As a design lead intern, I clarified product scope, organized the design team and Figma files, and established reusable visual standards."
+  },
+  "4": {
+    "name": "Monterey Bay Aquarium",
+    "category": "UI/UX",
+    "date": "March–August 2024",
+    "role": "Capstone Project Manager",
+    "hero": "mba-hifi-listing.webp",
+    "summary": "I managed a capstone team designing Bay Archive, an internal artifact borrowing tool for Monterey Bay Aquarium staff.",
+    "metadata": [
+      {
+        "label": "Role",
+        "value": "Project Manager"
+      },
+      {
+        "label": "Timeline",
+        "value": "6 months"
+      },
+      {
+        "label": "Team",
+        "value": "4 (PM + research + 2 design)"
+      },
+      {
+        "label": "Tools",
+        "value": "Figma · Maze · Google Suite"
+      }
+    ],
+    "overview": "<div class=\"top-pill-row\"><span class=\"card-pill\">Project Management</span><span class=\"card-pill\">UX Research</span><span class=\"card-pill\">Usability Testing</span><span class=\"card-pill\">Product Design</span><span class=\"card-pill\">Stakeholder Communications</span></div>",
+    "sections": [
+      {
+        "title": "The context",
+        "id": "section-0",
+        "intro": "",
+        "textLayout": "two-column",
+        "mediaLayout": "full",
+        "blocks": [],
+        "contextHtml": "<div><p>Educators relied on in-person requests, emails, and spreadsheets. Availability was difficult to check, while administrators lacked a central view of loans and returns.</p></div><div><p>As project manager on a six-month capstone, I coordinated scope, timelines, and stakeholder communication. I also helped shape flows and critiques; I was not the team’s primary designer.</p></div>"
+      },
+      {
+        "title": "Understanding the work",
+        "id": "section-1",
+        "intro": "",
+        "textLayout": "two-column",
+        "mediaLayout": "full",
+        "blocks": [
+          {
+            "kind": "media",
+            "layout": "full",
+            "html": "<div class=\"media-stage media-stage-pair\"><div class=\"media-stage-item\"><img src=\"assets/mba-environment-sketch.webp\" alt=\"Hand-drawn environment sketch of the lab space and artifact storage room\"></div><div class=\"media-stage-item\"><img src=\"assets/mba-erin.webp\" alt=\"Erin standing in the Monterey Bay Aquarium lab space\"></div></div>"
+          },
+          {
+            "kind": "split",
+            "layout": "image-text",
+            "mediaHtml": "<div class=\"media-stage media-stage-single\"><div class=\"media-stage-item\"><img src=\"assets/mba-bryant.webp\" alt=\"Bryant sitting in the Monterey Bay Aquarium lab space\"></div></div>",
+            "textHtml": "<div><p>We examined catalog and online-shopping patterns as a way to combine browsing and requests. The useful parallel was a catalog-to-checkout flow, adapted to internal borrowing rather than purchasing.</p></div>"
+          }
+        ],
+        "contextHtml": "<div><p>We researched educators requesting artifacts and administrators managing them. Personas and journey maps highlighted breakdowns in availability, item status, and pickup coordination.</p></div>"
+      },
+      {
+        "title": "Defining two connected flows",
+        "id": "section-2",
+        "intro": "",
+        "textLayout": "two-column",
+        "mediaLayout": "full",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<div class=\"point-stage point-stage-roles\"><ul class=\"point-grid\"><li class=\"point-card\"><span class=\"point-kicker\"><span class=\"point-symbol\" aria-hidden=\"true\">01</span>User role 01</span><h3>Requester: find and borrow</h3><p>Educators need to see what is available, inspect item details, and submit a request without a chain of emails.</p><span class=\"point-direction\">↳ Catalog → item details → request</span></li><li class=\"point-card\"><span class=\"point-kicker\"><span class=\"point-symbol\" aria-hidden=\"true\">02</span>User role 02</span><h3>Administrator: review and track</h3><p>Administrators need to approve requests, track loans, and maintain inventory and condition information.</p><span class=\"point-direction\">↳ Request queue → approval → inventory</span></li></ul></div>"
+          },
+          {
+            "kind": "media",
+            "layout": "full",
+            "html": "<div class=\"media-stage media-stage-pair\"><div class=\"media-stage-item\"><img class=\"case-image\" src=\"assets/mba-big-picture-storyboard.webp\" alt=\"Big-picture storyboard sketch for using the Monterey Bay Aquarium artifact database\"></div><div class=\"media-stage-item\"><img class=\"case-image\" src=\"assets/mba-storyboard-flow.webp\" alt=\"Storyboard sketches showing artifact browsing, filtering, item details, and cart flow\"></div></div>"
+          }
+        ],
+        "contextHtml": "<p>Research identified two connected roles. The system had to support each side of a loan without losing the connection between them.</p>"
+      },
+      {
+        "title": "Testing the structure",
+        "id": "section-3",
+        "intro": "",
+        "textLayout": "two-column",
+        "mediaLayout": "full",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<ol class=\"feature-sequence\"><li class=\"feature-row\"><div class=\"feature-art\"><img src=\"assets/mba-requester-wireframes.webp\" alt=\"Requester browse and borrowing wireframes\"></div><div class=\"feature-copy\"><p>Borrow a familiar model. The requester flow used a catalog-to-checkout structure to make item availability and borrowing requests easier to understand.</p></div></li><li class=\"feature-row\"><div class=\"feature-art\"><img src=\"assets/mba-admin-wireframes.webp\" alt=\"Administrator request and inventory wireframes\"></div><div class=\"feature-copy\"><p>Connect requests to inventory. The administrator flow supported reviewing submissions and updating item information. Testing both flows helped us see how the two roles depended on one another.</p></div></li></ol>"
+          },
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<aside class=\"research-finding\"><span class=\"point-kicker\">Research → design decision</span><h3>Search needed the staff’s vocabulary</h3><p>Staff identified artifacts through taxonomy and scientific names. We adapted the catalog and filters to that biological specificity, rather than relying only on broad everyday categories.</p></aside>"
+          }
+        ],
+        "contextHtml": "<p>We used low-fidelity flows to test the structure before polishing the interface. Staff feedback changed what the catalog needed to support.</p>"
+      },
+      {
+        "title": "Refining the experience",
+        "id": "section-4",
+        "intro": "",
+        "textLayout": "two-column",
+        "mediaLayout": "full",
+        "blocks": [],
+        "contextHtml": "<div><p>The final concept combined a searchable catalog, availability and condition indicators, and a multi-step request flow. Administrators had a dashboard for requests and inventory actions.</p></div><div><p>Maze testing and follow-up feedback informed labels, date and time controls, item identifiers, and order navigation. We prioritized scannable information for staff with varied technical experience.</p></div>"
+      },
+      {
+        "title": "The outcome",
+        "id": "section-5",
+        "intro": "",
+        "textLayout": "two-column",
+        "mediaLayout": "full",
+        "blocks": [],
+        "contextHtml": "<div><p>The team produced requester and administrator flows, a prototype, final research documentation, and developer requirements. The concept gave both roles a shared view of the borrowing process.</p></div><div><p>The work was scoped for potential implementation by UCI’s Software Engineering program. The handoff connected our research findings to the proposed interface and implementation requirements.</p></div>"
+      },
+      {
+        "title": "Takeaways",
+        "id": "section-6",
+        "intro": "",
+        "textLayout": "two-column",
+        "mediaLayout": "full",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<div class=\"point-stage point-stage-takeaways\"><ul class=\"point-grid\"><li class=\"point-card\"><span class=\"point-kicker\"><span class=\"point-symbol\" aria-hidden=\"true\">01</span>Takeaway 01</span><h3>Validate domain assumptions</h3><p>Staff’s need for taxonomy and scientific names changed how we approached the catalog and filters.</p></li><li class=\"point-card\"><span class=\"point-kicker\"><span class=\"point-symbol\" aria-hidden=\"true\">02</span>Takeaway 02</span><h3>Coordinate around decisions</h3><p>Managing scope and stakeholder communication helped the team keep moving as requirements evolved.</p></li><li class=\"point-card\"><span class=\"point-kicker\"><span class=\"point-symbol\" aria-hidden=\"true\">03</span>Takeaway 03</span><h3>Design for both sides</h3><p>A borrowing experience only works when requester actions and administrator responsibilities fit together.</p></li></ul></div>"
+          }
+        ],
+        "contextHtml": ""
+      }
+    ],
+    "subtitle": "Bay Archive — artifact database & borrowing system",
+    "lead": "I led a four-person team designing Bay Archive, an artifact catalog and borrowing system for Monterey Bay Aquarium educators.",
+    "detail": "We combined field research, interviews, focus groups, and usability testing to deliver high-fidelity requester and administrator flows with developer handoff documentation."
+  },
+  "5": {
+    "name": "Cardboard Collecting Show",
+    "category": "Graphic Design",
+    "date": "2025–present",
+    "role": "Graphic & Web Designer",
+    "hero": "cardboard-second-show-announcement.webp",
+    "summary": "Branding, website, and social media graphics for a local trading card show.",
+    "metadata": [
+      {
+        "label": "Role",
+        "value": "Graphic & web designer"
+      },
+      {
+        "label": "Timeline",
+        "value": "2025–present"
+      },
+      {
+        "label": "Tools",
+        "value": "Figma · Framer"
+      }
+    ],
+    "overview": "<div class=\"top-pill-row\"><span class=\"card-pill\">Branding</span><span class=\"card-pill\">Web Design</span><span class=\"card-pill\">Graphic Design</span><span class=\"card-pill\">Event Design</span><span class=\"card-pill\">Web Development</span></div>",
+    "sections": [
+      {
+        "title": "First show announcement",
+        "id": "section-0",
+        "intro": "",
+        "textLayout": "two-column",
+        "mediaLayout": "full",
+        "contextHtml": "<p>The organizer wanted something fun, a little cheeky, and somewhere in the realm of anime &amp; manga. So I went with chunky lettering, thick black outlines, and halftone textures.</p><p>The funny thing is, he ended up asking me to take most of that back out! We dropped the dotted background and the spread of trading cards, which gave our little mascot a lot more room.</p>",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<div class=\"media-stage media-stage-pair cardboard-branding\"><figure class=\"media-stage-item\"><img src=\"assets/cardboard-first-show-design-exploration.webp\" alt=\"First draft with outlined lettering, a halftone background, and a spread of trading cards\"><figcaption>First draft · Manga-inspired lettering &amp; textures</figcaption></figure><figure class=\"media-stage-item\"><img src=\"assets/cardboard-first-show-published.webp\" alt=\"Published first-show graphic with a smiling card pack on a plain white background\"><figcaption>Published version · More room for the mascot</figcaption></figure></div>"
+          }
+        ]
+      },
+      {
+        "title": "Website design & development",
+        "id": "section-1",
+        "intro": "",
+        "textLayout": "two-column",
+        "mediaLayout": "full",
+        "contextHtml": "<p>A collector might come looking for a rare card. A beginner might just want someone to teach them how to play. I organized the website around what visitors could do at the show, from learning to build a deck to decorating cards with stickers and washi tape.</p><p><a href=\"https://cardboardcollectingshow.com/\" target=\"_blank\" rel=\"noopener\">Visit the live website ↗</a></p>",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<ol class=\"feature-sequence\"><li class=\"feature-row\"><div class=\"feature-art\"><div class=\"desktop-screen\" tabindex=\"0\" role=\"region\" aria-label=\"Scrollable Cardboard Collecting Show website preview\"><img src=\"assets/cardboard-collecting-show-website.webp\" alt=\"Cardboard Collecting Show website\"></div><span class=\"preview-hint\">Scroll within the preview · click to enlarge</span></div><div class=\"feature-copy\"><p>I built the site in Framer and embedded the storefront so visitors could buy tickets right there. Vendors and volunteers had their own links in the main navigation.</p></div></li></ol>"
+          }
+        ]
+      },
+      {
+        "title": "Refreshed branding",
+        "id": "section-2",
+        "intro": "",
+        "textLayout": "two-column",
+        "mediaLayout": "full",
+        "contextHtml": "<p>Our event organizer got hit by a car. So we postponed our second show.</p><p>When we announced the new date, I gave our mascot a bandage and a cane. The date went on that big yellow sign.</p><p>We gave people three more reasons to come. Alongside “Buy, Sell, Trade,” the new announcement invited them to learn, compete, and decorate.</p>",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<div class=\"media-stage media-stage-pair media-stage-posters\"><figure class=\"media-stage-item\"><img src=\"assets/cardboard-second-show-postponed.webp\" alt=\"Original October 19 announcement for the postponed show\"><figcaption>Original date · October 19</figcaption></figure><figure class=\"media-stage-item\"><img src=\"assets/cardboard-second-show-announcement.webp\" alt=\"Updated Cardboard Collecting Show announcement\"><figcaption>Rescheduled show · May 17</figcaption></figure></div>"
+          },
+          {
+            "kind": "split",
+            "mediaHtml": "<div class=\"media-stage cardboard-guide\"><div class=\"cardboard-logo\"><img src=\"assets/cardboard-walking.webp\" width=\"471\" height=\"542\" loading=\"lazy\" decoding=\"async\" alt=\"Our mascot, an open pack of cards with a smile and a pair of brown shoes\"><img src=\"assets/cardboard-wordmark.webp\" width=\"746\" height=\"635\" loading=\"lazy\" decoding=\"async\" alt=\"The Cardboard Collecting Show wordmark in three rising lines of black lettering\"></div><div class=\"cardboard-palette\"><div role=\"img\" aria-label=\"Primary colors include charcoal, brown, sky blue\">Primary<div class=\"cardboard-colors\"><span title=\"Charcoal #1C1C1C\" style=\"background:#1C1C1C\"></span><span title=\"Brown #91705C\" style=\"background:#91705C\"></span><span title=\"Sky blue #A6C8FF\" style=\"background:#A6C8FF\"></span></div></div><div role=\"img\" aria-label=\"Secondary colors include cream, orange, lavender, matcha\">Secondary<div class=\"cardboard-colors\"><span title=\"Cream #FFF8F1\" style=\"background:#FFF8F1\"></span><span title=\"Orange #F5AC7E\" style=\"background:#F5AC7E\"></span><span title=\"Lavender #C9B6FF\" style=\"background:#C9B6FF\"></span><span title=\"Matcha #B8D9A0\" style=\"background:#B8D9A0\"></span></div></div><div role=\"img\" aria-label=\"Accent colors include hot pink, yellow\">Accent<div class=\"cardboard-colors\"><span title=\"Hot pink #F26284\" style=\"background:#F26284\"></span><span title=\"Yellow #FFE07C\" style=\"background:#FFE07C\"></span></div></div></div><img src=\"assets/cardboard-type.webp\" width=\"831\" height=\"432\" loading=\"lazy\" decoding=\"async\" alt=\"Bangers for titles and emphasis, and Lexend in five weights from ExtraBold to Light for everyday use\"></div>",
+            "textHtml": "<h3>Putting together our brand guide</h3><p>I’d been feeling like our blue &amp; white branding was a little flat, so for the second show I added bright yellow and orange. I wanted something fun and a little cheeky that would stand out among the other local card shows in my feed.</p><p>A little bit of that comic book feel stuck around! I used Bangers for our wordmark and paired it with Lexend for the dates, times &amp; ticket prices.</p>"
+          }
+        ]
+      },
+      {
+        "id": "mascot-art",
+        "title": "New variations of mascot art",
+        "intro": "",
+        "contextHtml": "<p>I started sketching our little guy doing things you’d see at the show. Which is how I ended up drawing a pack of cards selling cards.</p><p>Three of these poses made it into the sponsorship guide below!</p>",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<div class=\"media-stage cardboard-poses\"><figure class=\"cardboard-pose\"><img src=\"assets/cardboard-sketch-thinking.webp\" width=\"2048\" height=\"2048\" loading=\"lazy\" decoding=\"async\" alt=\"Pencil sketch of our mascot deciding which of three cards to play\"><img src=\"assets/cardboard-mascot-thinking.webp\" width=\"3000\" height=\"3000\" loading=\"lazy\" decoding=\"async\" alt=\"Finished illustration of our mascot deciding which of three cards to play\"></figure><figure class=\"cardboard-pose\"><img src=\"assets/cardboard-sketch-stars.webp\" width=\"2048\" height=\"2048\" loading=\"lazy\" decoding=\"async\" alt=\"Pencil sketch of our mascot holding a card with stars in his eyes\"><img src=\"assets/cardboard-mascot-stars.webp\" width=\"3000\" height=\"3000\" loading=\"lazy\" decoding=\"async\" alt=\"Finished illustration of our mascot holding a card with stars in his eyes\"></figure><figure class=\"cardboard-pose\"><img src=\"assets/cardboard-sketch-yay.webp\" width=\"2048\" height=\"2048\" loading=\"lazy\" decoding=\"async\" alt=\"Pencil sketch of our mascot jumping up with a card in the air\"><img src=\"assets/cardboard-mascot-yay.webp\" width=\"3000\" height=\"3000\" loading=\"lazy\" decoding=\"async\" alt=\"Finished illustration of our mascot jumping up with a card in the air\"></figure><figure class=\"cardboard-pose\"><img src=\"assets/cardboard-sketch-vendor.webp\" width=\"2048\" height=\"2048\" loading=\"lazy\" decoding=\"async\" alt=\"Pencil sketch of our mascot showing off the cards at his vendor table\"><img src=\"assets/cardboard-mascot-vendor.webp\" width=\"3000\" height=\"3000\" loading=\"lazy\" decoding=\"async\" alt=\"Finished illustration of our mascot showing off the cards at his vendor table\"></figure></div>"
+          }
+        ]
+      },
+      {
+        "id": "sponsorship-guide",
+        "title": "A two-page sponsorship guide",
+        "intro": "",
+        "contextHtml": "<p>I used photos and attendance numbers to give potential sponsors a feel for the crowd. Then I broke down what each of the three sponsorship levels included.</p><p>Products &amp; services could count toward a sponsorship, too!</p>",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<div class=\"media-stage media-stage-pair cardboard-gallery\"><figure class=\"media-stage-item\"><img src=\"assets/cardboard-sponsorships-1a.webp\" width=\"1224\" height=\"1584\" loading=\"lazy\" decoding=\"async\" alt=\"First page of the sponsorship guide with audience numbers, photos from the show, and reasons to sponsor\"><figcaption>Who comes to the show</figcaption></figure><figure class=\"media-stage-item\"><img src=\"assets/cardboard-sponsorships-2a.webp\" width=\"1224\" height=\"1584\" loading=\"lazy\" decoding=\"async\" alt=\"Second page of the sponsorship guide comparing Community, Supporting, and Premier benefits and in-kind options\"><figcaption>Sponsorship levels &amp; perks</figcaption></figure></div>"
+          }
+        ]
+      },
+      {
+        "id": "social-graphics",
+        "title": "Social media graphics",
+        "intro": "",
+        "contextHtml": "<p>Here are just a few of the graphics I made for the show.</p><p>I borrowed LE SSERAFIM’s look for the concert ticket giveaway and binder.studio’s for the free binder inserts. I still snuck our little mascot into both!</p>",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<div class=\"media-stage media-stage-pair cardboard-gallery\"><figure class=\"media-stage-item\"><img src=\"assets/cardboard-lsf.webp\" width=\"2160\" height=\"2700\" loading=\"lazy\" decoding=\"async\" alt=\"LE SSERAFIM concert ticket and light stick giveaway with our mascot against a blue ocean backdrop\"><figcaption>LE SSERAFIM · Concert giveaway</figcaption></figure><figure class=\"media-stage-item\"><img src=\"assets/cardboard-binder-studio.webp\" width=\"2160\" height=\"2700\" loading=\"lazy\" decoding=\"async\" alt=\"A mint and navy binder.studio post offering free custom artwork inserts at the Trading &amp; Decorating Zone\"><figcaption>binder.studio · Free binder inserts</figcaption></figure><figure class=\"media-stage-item\"><img src=\"assets/cardboard-ticket-pricing.webp\" width=\"2160\" height=\"2700\" loading=\"lazy\" decoding=\"async\" alt=\"Three illustrated tickets compare online and at-the-door prices for general admission, VIPs, and students\"><figcaption>Ticket pricing</figcaption></figure><figure class=\"media-stage-item\"><img src=\"assets/cardboard-schedule.webp\" width=\"2160\" height=\"2700\" loading=\"lazy\" decoding=\"async\" alt=\"October 18 schedule with game demos, raffle deadlines, and all-day trading and decorating\"><figcaption>Show day schedule</figcaption></figure></div>"
+          }
+        ]
+      }
+    ],
+    "subtitle": "Event marketing for a South Bay trading card community",
+    "lead": "Branding & promoting a trading card show in San Jose",
+    "detail": "I helped launch the Cardboard Collecting Show at Guildhouse in May 2025. I built our website and designed everything from the first announcement on social media to the signs on the tables. The event organizer gave me a rough idea of what to include, and I wrote all the copy you see in these graphics.",
+    "heroHtml": "<img src=\"assets/cardboard-second-show-announcement.webp\" width=\"1080\" height=\"1350\" alt=\"Cardboard Collecting Show announcement with our bandaged mascot and the new May 17 date\"><img src=\"assets/cardboard-ticket-pricing.webp\" width=\"2160\" height=\"2700\" alt=\"Illustrated tickets for general admission, VIPs, and students\"><img src=\"assets/cardboard-sponsorships-2a.webp\" width=\"1224\" height=\"1584\" alt=\"Community, Supporting, and Premier sponsorships with three illustrations of our mascot\">"
+  },
+  "10": {
+    "name": "FanimeCon",
+    "category": "Graphic Design",
+    "date": "2023–2025",
+    "role": "Graphic Designer",
+    "hero": "fanime-jfashion-applications.png",
+    "summary": "Sponsorship writing and social media design for San Jose’s annual anime convention.",
+    "lead": "I helped keep FanimeCon in fans’ feeds between conventions.",
+    "subtitle": "Sponsorship writing and social media design for San Jose’s annual anime convention.",
+    "detail": "For San Jose’s annual anime convention, I wrote and designed a 23-slide sponsorship proposal. I also moved from the Creative team to Social Media, where a friend planned what to post and when. I designed the graphics, from volunteer calls to cosplay lineups.",
+    "overview": "",
+    "metadata": [
+      {
+        "label": "Role",
+        "value": "Graphic Designer"
+      },
+      {
+        "label": "Timeline",
+        "value": "2023–2025"
+      },
+      {
+        "label": "Team",
+        "value": "Creative, then Social Media"
+      },
+      {
+        "label": "Tools",
+        "value": "Adobe Creative Suite (Illustrator and Photoshop), Figma, Figma Slides"
+      }
+    ],
+    "sections": [
+      {
+        "id": "sponsorship",
+        "title": "Pitching FanimeCon to sponsors",
+        "intro": "",
+        "contextHtml": "<p>How do you pitch an anime convention to someone who’s never been to one? My teammate gave me a loose outline. I turned it into a tour of the weekend, taking sponsors from the prints and pins in Artist Alley to the runway at the J-Fashion show.</p><p>Once they could picture the convention, I wanted them to picture their brand there, too. I paired the sponsorship benefits with mockups of a weekend badge and an Instagram thank-you post. Here are eight slides from the proposal.</p>",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<div class=\"fan-viewer\"><div class=\"fan-deck\" role=\"region\" aria-roledescription=\"carousel\" aria-label=\"Selected sponsorship proposal slides\">\n<button class=\"fan-screen\" type=\"button\" aria-label=\"Enlarge slides\" aria-describedby=\"fan-slide-description\"><img id=\"fan-slide-description\" alt=\"\" width=\"1280\" height=\"720\" draggable=\"false\"></button>\n<div class=\"fan-transport\"><div class=\"fan-status\" aria-live=\"polite\" aria-atomic=\"true\"><span class=\"fan-n\"></span><span class=\"fan-title\"></span></div><button class=\"fan-command fan-prev\" type=\"button\" title=\"Previous slide\" aria-label=\"Previous slide\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 12H4M11 5L4 12L11 19\"/></svg></button><button class=\"fan-command fan-next\" type=\"button\" title=\"Next slide\" aria-label=\"Next slide\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12H20M13 5L20 12L13 19\"/></svg></button><button class=\"fan-command fan-more\" type=\"button\" title=\"Enlarge slides\" aria-label=\"Enlarge slides\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 4H4V9M15 4H20V9M20 15V20H15M9 20H4V15\"/></svg></button></div>\n<div class=\"fan-index\" role=\"group\" aria-label=\"Choose a slide\"><button class=\"fan-mini\" type=\"button\" data-name=\"Opening slide\" data-description=\"FanimeCon event overview and sponsorship opportunities, over a photograph of the busy convention lobby.\" title=\"Opening slide\" aria-label=\"Show slide 1 of 8 · Opening slide\"><img alt=\"\" src=\"assets/fanime-sponsorship-01.png\" width=\"1280\" height=\"720\" draggable=\"false\"></button><button class=\"fan-mini\" type=\"button\" data-name=\"By fans, for fans\" data-description=\"Photos of the convention floor, fashion show and crowds introduce an annual celebration of anime, cosplay, music and games.\" title=\"By fans, for fans\" aria-label=\"Show slide 2 of 8 · By fans, for fans\"><img alt=\"\" src=\"assets/fanime-sponsorship-04.png\" width=\"1280\" height=\"720\" draggable=\"false\"></button><button class=\"fan-mini\" type=\"button\" data-name=\"Summer Matsuri Festival\" data-description=\"The 2025 summer festival theme pairs a costumed character and tanuki with a description of Japanese street food, games and performances.\" title=\"Summer Matsuri Festival\" aria-label=\"Show slide 3 of 8 · Summer Matsuri Festival\"><img alt=\"\" src=\"assets/fanime-sponsorship-09.png\" width=\"1280\" height=\"720\" draggable=\"false\"></button><button class=\"fan-mini\" type=\"button\" data-name=\"Exhibit halls\" data-description=\"Three photo panels introduce Artist Alley, Dealers Hall and Gaming Hall, from handmade prints to arcade games.\" title=\"Exhibit halls\" aria-label=\"Show slide 4 of 8 · Exhibit halls\"><img alt=\"\" src=\"assets/fanime-sponsorship-11.png\" width=\"1280\" height=\"720\" draggable=\"false\"></button><button class=\"fan-mini\" type=\"button\" data-name=\"Fanimaid Café &amp; J-Fashion\" data-description=\"Themed café activities, fashion workshops and the J-Fashion Market appear alongside photos of volunteers and models.\" title=\"Fanimaid Café &amp; J-Fashion\" aria-label=\"Show slide 5 of 8 · Fanimaid Café &amp; J-Fashion\"><img alt=\"\" src=\"assets/fanime-sponsorship-12.png\" width=\"1280\" height=\"720\" draggable=\"false\"></button><button class=\"fan-mini\" type=\"button\" data-name=\"Special events\" data-description=\"Photo collages introduce the Black and White Ball, MusicFest and Charity Auction.\" title=\"Special events\" aria-label=\"Show slide 6 of 8 · Special events\"><img alt=\"\" src=\"assets/fanime-sponsorship-15.png\" width=\"1280\" height=\"720\" draggable=\"false\"></button><button class=\"fan-mini\" type=\"button\" data-name=\"Sponsorship opportunities\" data-description=\"A sample program guide accompanies the invitation to sponsors. Every package includes mentions in the program guide and on the website.\" title=\"Sponsorship opportunities\" aria-label=\"Show slide 7 of 8 · Sponsorship opportunities\"><img alt=\"\" src=\"assets/fanime-sponsorship-18.png\" width=\"1280\" height=\"720\" draggable=\"false\"></button><button class=\"fan-mini\" type=\"button\" data-name=\"Bronze package\" data-description=\"The proposed $1,000 Bronze package includes a contest, a social media post and two weekend badges. A badge and an Instagram thank-you post are shown as mockups.\" title=\"Bronze package\" aria-label=\"Show slide 8 of 8 · Bronze package\"><img alt=\"\" src=\"assets/fanime-sponsorship-19.png\" width=\"1280\" height=\"720\" draggable=\"false\"></button></div></div>\n<dialog class=\"fan-pop\" aria-label=\"Enlarged sponsorship slides\"></dialog></div>"
+          }
+        ]
+      },
+      {
+        "id": "volunteers",
+        "title": "Recruiting volunteers",
+        "intro": "",
+        "contextHtml": "<p>A volunteer flyer on a bulletin board gets the whole page. In a busy Discord chat, it gets a thumbnail. I switched from a portrait layout to a wide 2:1 graphic so fans could see the full call for volunteers without opening the image.</p>",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<div class=\"media-stage fan-recruit\"><figure class=\"media-stage-item\"><img src=\"assets/fanime-print-flyer.png\" loading=\"lazy\" decoding=\"async\" width=\"611\" height=\"790\" alt=\"Portrait print flyer recruiting social media volunteers, with a racing turtle, a rabbit and a QR code.\"><figcaption>Print flyer</figcaption></figure><figure class=\"media-stage-item\"><img src=\"assets/fanime-discord-recruitment.png\" loading=\"lazy\" decoding=\"async\" width=\"1230\" height=\"615\" alt=\"Wide Discord graphic recruiting graphic designers, social media coordinators, photographers and video editors.\"><figcaption>Discord graphic</figcaption></figure></div>"
+          }
+        ]
+      },
+      {
+        "id": "j-fashion",
+        "title": "Reaching vendors in January",
+        "intro": "",
+        "contextHtml": "<p>FanimeCon was in May, but J-Fashion Market applications closed January 25. I wanted vendors to picture their own booth months before the convention, so I pulled photos from past markets. The pink scallops I drew to frame the photos became rows on the application calendar.</p>",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<div class=\"fan-palettes\"><div class=\"fan-palette\"><span>J-Fashion</span><div class=\"fan-swatches\"><span title=\"#5C3C8D\" role=\"img\" aria-label=\"#5C3C8D\" style=\"background:#5C3C8D\"></span><span title=\"#EB128D\" role=\"img\" aria-label=\"#EB128D\" style=\"background:#EB128D\"></span><span title=\"#FD8CC4\" role=\"img\" aria-label=\"#FD8CC4\" style=\"background:#FD8CC4\"></span><span title=\"#FFCDE8\" role=\"img\" aria-label=\"#FFCDE8\" style=\"background:#FFCDE8\"></span></div></div></div><div class=\"media-stage media-stage-pair fanime-pair\"><figure class=\"media-stage-item\"><img src=\"assets/fanime-jfashion-applications.png\" loading=\"lazy\" decoding=\"async\" width=\"840\" height=\"840\" alt=\"Two photos of vendors at past markets, framed by pink lace and a January 25 deadline.\"><figcaption>Designer &amp; vendor applications</figcaption></figure><figure class=\"media-stage-item\"><img src=\"assets/fanime-jfashion-calendar.png\" loading=\"lazy\" decoding=\"async\" width=\"840\" height=\"840\" alt=\"J-Fashion calendar with three scalloped rows for January 11, March 7 and March 8.\"><figcaption>Dates for designers, vendors &amp; models</figcaption></figure></div>"
+          }
+        ]
+      },
+      {
+        "id": "announcements",
+        "title": "Hotel dates &amp; open calls",
+        "intro": "",
+        "contextHtml": "<p>For hotel registration, fans needed to know when their turn was coming up. I gave each step its own band of color so they could find their date quickly. For the Masquerade, I made “judges” the biggest word on the page so cosplayers could tell at a glance who we were looking for.</p>",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<div class=\"fan-palettes\"><div class=\"fan-palette\"><span>FanimeCon</span><div class=\"fan-swatches\"><span title=\"#162D4E\" role=\"img\" aria-label=\"#162D4E\" style=\"background:#162D4E\"></span><span title=\"#0E4C8C\" role=\"img\" aria-label=\"#0E4C8C\" style=\"background:#0E4C8C\"></span><span title=\"#B8D9F0\" role=\"img\" aria-label=\"#B8D9F0\" style=\"background:#B8D9F0\"></span><span title=\"#ED7735\" role=\"img\" aria-label=\"#ED7735\" style=\"background:#ED7735\"></span><span title=\"#F6E734\" role=\"img\" aria-label=\"#F6E734\" style=\"background:#F6E734\"></span></div></div></div><div class=\"media-stage media-stage-pair fanime-pair\"><figure class=\"media-stage-item\"><img src=\"assets/fanime-housing.png\" loading=\"lazy\" decoding=\"async\" width=\"480\" height=\"480\" alt=\"Navy housing timeline with yellow, orange and blue bands for three January dates.\"><figcaption>Hotel registration timeline</figcaption></figure><figure class=\"media-stage-item\"><img src=\"assets/fanime-masquerade-judges.png\" loading=\"lazy\" decoding=\"async\" width=\"480\" height=\"480\" alt=\"A navy and orange frame surrounds the call for experienced cosplayers, with a yellow Apply today circle.\"><figcaption>Masquerade judges</figcaption></figure></div>"
+          }
+        ]
+      },
+      {
+        "id": "cosplay",
+        "title": "Sharing cosplay plans",
+        "intro": "",
+        "contextHtml": "<p>FanimeCon needed to tell cosplayers where to meet. Fans wanted to show friends who they’d be dressing up as each day. I made templates for both, with space for fans to share anything from a single look to a six-costume lineup.</p><p>The Creative team supplied the character art, fireworks, and San Jose skyline for the 2025 summer festival theme.</p>",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<div class=\"media-stage fan-cos\"><figure class=\"fan-set\"><div class=\"fan-strip\"><img src=\"assets/fanime-gathering-pink.png\" loading=\"lazy\" decoding=\"async\" width=\"690\" height=\"690\" alt=\"December 27 gathering template A with a pink sky and a row for day, time and location.\"><img src=\"assets/fanime-gathering-blue.png\" loading=\"lazy\" decoding=\"async\" width=\"690\" height=\"690\" alt=\"December 27 gathering template B with a blue sky and yellow sun.\"><img src=\"assets/fanime-gathering-night.png\" loading=\"lazy\" decoding=\"async\" width=\"690\" height=\"690\" alt=\"December 27 gathering template C with fireworks above the convention center.\"></div><figcaption>For Fanime’s gatherings</figcaption></figure><figure class=\"fan-set\"><div class=\"fan-strip\"><img src=\"assets/fanime-lineup-1.png\" loading=\"lazy\" decoding=\"async\" width=\"590\" height=\"590\" alt=\"Attendee lineup template with one image slot and a day label.\"><img src=\"assets/fanime-lineup-3.png\" loading=\"lazy\" decoding=\"async\" width=\"590\" height=\"590\" alt=\"Attendee template with three horizontal slots beside the tanuki mascot.\"><img src=\"assets/fanime-lineup-6.png\" loading=\"lazy\" decoding=\"async\" width=\"590\" height=\"590\" alt=\"Attendee template with six labeled slots and a fox mascot above them.\"></div><figcaption>For attendees</figcaption></figure></div>"
+          }
+        ]
+      },
+      {
+        "id": "holidays",
+        "title": "Between conventions",
+        "intro": "",
+        "contextHtml": "<p>We didn’t want every post to ask fans to do something. The holidays gave us a reason to just say hi. I built a scene around the artists’ characters for each greeting, from a string of lights in the snow to fireworks over the San Jose Convention Center.</p>",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<div class=\"media-stage media-stage-pair fanime-three\"><figure class=\"media-stage-item\"><img src=\"assets/fanime-thanksgiving.png\" loading=\"lazy\" decoding=\"async\" width=\"480\" height=\"480\" alt=\"Autumn leaves frame two Fanime characters and a pumpkin.\"><figcaption>Thanksgiving</figcaption></figure><figure class=\"media-stage-item\"><img src=\"assets/fanime-holidays.png\" loading=\"lazy\" decoding=\"async\" width=\"480\" height=\"480\" alt=\"Fanime characters among gifts, string lights and snow-covered trees.\"><figcaption>Happy Holidays</figcaption></figure><figure class=\"media-stage-item\"><img src=\"assets/fanime-new-year.png\" loading=\"lazy\" decoding=\"async\" width=\"480\" height=\"480\" alt=\"A character in a yellow yukata stands beside 2025 over the San Jose skyline.\"><figcaption>New Year’s</figcaption></figure></div>"
+          }
+        ]
+      },
+      {
+        "id": "highlights",
+        "title": "Instagram Highlights",
+        "intro": "",
+        "contextHtml": "<p>How much detail could I fit into a circle that small? I tried three backgrounds for the same seven covers to see how much of the festival theme I could keep while leaving the icons and day labels easy to read.</p>",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<div class=\"media-stage fan-ig\"><figure class=\"fan-set\"><div class=\"fan-icons\"><img src=\"assets/fanime-highlight-rings-year.png\" loading=\"lazy\" decoding=\"async\" width=\"180\" height=\"180\" alt=\"2024 · Color rings Highlight cover\"><img src=\"assets/fanime-highlight-rings-sponsors.png\" loading=\"lazy\" decoding=\"async\" width=\"180\" height=\"180\" alt=\"Sponsors · Color rings Highlight cover\"><img src=\"assets/fanime-highlight-rings-map.png\" loading=\"lazy\" decoding=\"async\" width=\"180\" height=\"180\" alt=\"Map · Color rings Highlight cover\"><img src=\"assets/fanime-highlight-rings-cosplay.png\" loading=\"lazy\" decoding=\"async\" width=\"180\" height=\"180\" alt=\"Cosplay · Color rings Highlight cover\"><img src=\"assets/fanime-highlight-rings-fri.png\" loading=\"lazy\" decoding=\"async\" width=\"180\" height=\"180\" alt=\"Friday · Color rings Highlight cover\"><img src=\"assets/fanime-highlight-rings-sat.png\" loading=\"lazy\" decoding=\"async\" width=\"180\" height=\"180\" alt=\"Saturday · Color rings Highlight cover\"><img src=\"assets/fanime-highlight-rings-sun.png\" loading=\"lazy\" decoding=\"async\" width=\"180\" height=\"180\" alt=\"Sunday · Color rings Highlight cover\"></div><figcaption>Color rings</figcaption></figure><figure class=\"fan-set\"><div class=\"fan-icons\"><img src=\"assets/fanime-highlight-waves-year.png\" loading=\"lazy\" decoding=\"async\" width=\"180\" height=\"180\" alt=\"2024 · Waves Highlight cover\"><img src=\"assets/fanime-highlight-waves-sponsors.png\" loading=\"lazy\" decoding=\"async\" width=\"180\" height=\"180\" alt=\"Sponsors · Waves Highlight cover\"><img src=\"assets/fanime-highlight-waves-map.png\" loading=\"lazy\" decoding=\"async\" width=\"180\" height=\"180\" alt=\"Map · Waves Highlight cover\"><img src=\"assets/fanime-highlight-waves-cosplay.png\" loading=\"lazy\" decoding=\"async\" width=\"180\" height=\"180\" alt=\"Cosplay · Waves Highlight cover\"><img src=\"assets/fanime-highlight-waves-fri.png\" loading=\"lazy\" decoding=\"async\" width=\"180\" height=\"180\" alt=\"Friday · Waves Highlight cover\"><img src=\"assets/fanime-highlight-waves-sat.png\" loading=\"lazy\" decoding=\"async\" width=\"180\" height=\"180\" alt=\"Saturday · Waves Highlight cover\"><img src=\"assets/fanime-highlight-waves-sun.png\" loading=\"lazy\" decoding=\"async\" width=\"180\" height=\"180\" alt=\"Sunday · Waves Highlight cover\"></div><figcaption>Waves</figcaption></figure><figure class=\"fan-set\"><div class=\"fan-icons\"><img src=\"assets/fanime-highlight-fireworks-year.png\" loading=\"lazy\" decoding=\"async\" width=\"180\" height=\"180\" alt=\"2024 · Fireworks Highlight cover\"><img src=\"assets/fanime-highlight-fireworks-sponsors.png\" loading=\"lazy\" decoding=\"async\" width=\"180\" height=\"180\" alt=\"Sponsors · Fireworks Highlight cover\"><img src=\"assets/fanime-highlight-fireworks-map.png\" loading=\"lazy\" decoding=\"async\" width=\"180\" height=\"180\" alt=\"Map · Fireworks Highlight cover\"><img src=\"assets/fanime-highlight-fireworks-cosplay.png\" loading=\"lazy\" decoding=\"async\" width=\"180\" height=\"180\" alt=\"Cosplay · Fireworks Highlight cover\"><img src=\"assets/fanime-highlight-fireworks-fri.png\" loading=\"lazy\" decoding=\"async\" width=\"180\" height=\"180\" alt=\"Friday · Fireworks Highlight cover\"><img src=\"assets/fanime-highlight-fireworks-sat.png\" loading=\"lazy\" decoding=\"async\" width=\"180\" height=\"180\" alt=\"Saturday · Fireworks Highlight cover\"><img src=\"assets/fanime-highlight-fireworks-sun.png\" loading=\"lazy\" decoding=\"async\" width=\"180\" height=\"180\" alt=\"Sunday · Fireworks Highlight cover\"></div><figcaption>Fireworks</figcaption></figure></div>"
+          }
+        ]
+      }
+    ],
+    "heroHtml": "<img src=\"assets/fanime-housing.png\" alt=\"Hotel registration timeline\" width=\"480\" height=\"480\"><img src=\"assets/fanime-jfashion-applications.png\" alt=\"J-Fashion market applications\" width=\"840\" height=\"840\"><img src=\"assets/fanime-new-year.png\" alt=\"FanimeCon New Year greeting\" width=\"480\" height=\"480\">"
+  },
+  "11": {
+    "name": "Treat Tracker",
+    "category": "UI/UX",
+    "date": "2026–present",
+    "role": "Product designer & builder",
+    "hero": "treat-tracker-home.webp",
+    "heroHtml": "<img src=\"assets/treat-tracker-home.webp\" width=\"864\" height=\"1928\" alt=\"Treat Tracker Home: recent drinks and a seven-day spending summary\"><img src=\"assets/treat-tracker-add-treat.webp\" width=\"864\" height=\"1928\" alt=\"Logging a treat: date, photo, and drink details\"><img src=\"assets/treat-tracker-templates.webp\" width=\"864\" height=\"1928\" alt=\"Saved favorite drink templates\">",
+    "lead": "A visual diary for the drinks you buy.",
+    "summary": "A personal drink diary with saved favorites and a rolling view of spending.",
+    "subtitle": "Independent mobile app · work in progress",
+    "detail": "I designed Treat Tracker in Figma, then used AI to help build it, directing and refining the implementation along the way. I’m testing it on my own phone as a progressive web app—a website you can add to your home screen and use like an app. It isn’t publicly launched yet.",
+    "overview": "",
+    "metadata": [
+      {
+        "label": "Project",
+        "value": "Solo design & development"
+      },
+      {
+        "label": "Timeline",
+        "value": "2026–present · in progress"
+      },
+      {
+        "label": "Tools",
+        "value": "Figma, React & TypeScript"
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "A diary at a glance",
+        "intro": "",
+        "contextHtml": "<p>I wanted a place to visually document the drinks I buy and see how those small purchases add up. Home pairs a rolling spending summary with a loose collection of drink photos. Older purchases move out of this recent view, but stay available in History.</p>",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<div class=\"media-stage media-stage-pair treat-screens\"><figure class=\"media-stage-item\"><img src=\"assets/treat-tracker-home.webp\" width=\"864\" height=\"1928\" alt=\"Recent drink photos arranged as a floating collection below the weekly spending summary\" loading=\"lazy\" decoding=\"async\"><figcaption>Home</figcaption></figure><figure class=\"media-stage-item\"><img src=\"assets/treat-tracker-history.webp\" width=\"864\" height=\"1928\" alt=\"Drink history grouped by month, with search, dates, shops, and prices\" loading=\"lazy\" decoding=\"async\"><figcaption>History</figcaption></figure></div>"
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "Less typing for repeat orders",
+        "intro": "",
+        "contextHtml": "<p>Each purchase has its own date, name, and optional photo, shop, and price. For drinks I order often, a saved template fills in the details. I can adjust that purchase without changing the template—or update a template without rewriting past purchases.</p>",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<div class=\"media-stage media-stage-pair treat-screens\"><figure class=\"media-stage-item\"><img src=\"assets/treat-tracker-add-treat.webp\" width=\"864\" height=\"1928\" alt=\"Add a treat form with a recent-date picker, camera and gallery options, and a shortcut to saved templates\" loading=\"lazy\" decoding=\"async\"><figcaption>Add a treat</figcaption></figure><figure class=\"media-stage-item\"><img src=\"assets/treat-tracker-templates.webp\" width=\"864\" height=\"1928\" alt=\"Searchable saved drink templates with names, shops, and default prices\" loading=\"lazy\" decoding=\"async\"><figcaption>Templates</figcaption></figure></div>"
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "Room for imperfect records",
+        "intro": "",
+        "contextHtml": "<p>I don’t always remember the exact price of a drink. An optional default estimate lets me keep logging without inventing a precise amount. Estimated prices are marked, and changing the default only affects new entries.</p>",
+        "blocks": [
+          {
+            "kind": "split",
+            "mediaHtml": "<div class=\"media-stage treat-settings\"><figure class=\"media-stage-item\"><img src=\"assets/treat-tracker-settings.webp\" width=\"864\" height=\"1928\" alt=\"Settings for an optional default price, the Home timeframe, appearance, and local data backups\" loading=\"lazy\" decoding=\"async\"><figcaption>Settings</figcaption></figure></div>",
+            "textHtml": "<p>Home can show the past 7 or 14 days. History keeps the longer record searchable, while Insights offers a broader view of spending.</p><p>Drinks, photos, and preferences stay in the browser on the device. Downloadable backups let me move my collection to another phone; there’s no account or cloud sync.</p>"
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "Building through daily use",
+        "intro": "",
+        "contextHtml": "<p>I started with one complete journey: log a drink, save it, see it on Home, and reopen the app without losing it. Using the app myself has since guided the refinements.</p><p>I’ve adjusted the floating collection to use space more naturally as drinks are added, and kept photo background removal automatic rather than adding manual editing tools.</p>",
+        "blocks": [
+          {
+            "kind": "composition",
+            "layout": "full",
+            "html": "<div class=\"treat-progress-copy\"><p>Background removal is still a work in progress. Real drink photos exposed leftover fragments and unreliable processing away from home. I’ve been refining cleanup and offline setup while keeping the original photo available if a cutout fails.</p></div>"
+          }
+        ]
+      }
+    ]
+  }
+}
