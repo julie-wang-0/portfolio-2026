@@ -773,13 +773,7 @@
         "title": "Building through daily use",
         "intro": "",
         "contextHtml": "<p>I started with one complete journey: log a drink, save it, see it on Home, and reopen the app without losing it. Using the app myself has since guided the refinements.</p><p>I’ve adjusted the floating collection to use space more naturally as drinks are added, and kept photo background removal automatic rather than adding manual editing tools.</p>",
-        "blocks": [
-          {
-            "kind": "composition",
-            "layout": "full",
-            "html": "<div class=\"treat-progress-copy\"><p>Background removal is still a work in progress. Real drink photos exposed leftover fragments and unreliable processing away from home. I’ve been refining cleanup and offline setup while keeping the original photo available if a cutout fails.</p></div>"
-          }
-        ]
+        "blocks": []
       }
     ]
   }
